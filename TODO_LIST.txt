@@ -1,0 +1,28 @@
+DAILY TO-DO LIST
+================
+
+DAILY SCHEDULE & PLAN
+=====================
+07:30 - 08.00 | EXERCISE
+08:00 - 08:30 | BREAKFAST
+08:30 - 17:30 | WORK (Main focus block)
+12:00 - 13:00 | LUNCH BREAK
+18:00 - 19:30 | DINNER & RELAX
+22:00         | BEDTIME
+
+HEALTH & WELLNESS
+=================
+[ ] Morning exercise - 30 minutes (Priority: HIGH, Est: 30 min)
+[ ] Drink 8 glasses of water throughout day (Priority: MEDIUM)
+[ ] Take lunch break away from screen (Priority: MEDIUM, Est: 1 hour)
+[ ] Evening meditation - 60 minutes (Priority: MEDIUM, Est: 30 min)
+
+NOTES:
+- 🎯 TODAY'S TARGET: Reduce screen time from 405 min to <350 min (-13%)
+- 🎯 SOCIAL MEDIA TARGET: Reduce from 110 min to <80 min (-27%)
+- 🔴 CRITICAL WINDOW: Disable notifications 14:00-16:00 (currently 52 min usage)
+- 🔴 SLEEP PRIORITY: Hard cutoff at 22:00 (currently using until 22:45)
+- ✅ PROTECT MORNING: 08:30-12:00 (currently 0 min - maintain!)
+- 🟡 DINNER/RELAX LIMIT: 18:00-19:30 batch social media to max 10 min
+- Break guidelines: 5-minute break every 30 minutes, 15-minute break every 90 minutes
+- Last device usage allowed: 21:30 (to ensure good sleep at 22:00)

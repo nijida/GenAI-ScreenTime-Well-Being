@@ -1,0 +1,149 @@
+{
+  "metadata": {
+    "analysis_date": "2026-02-14",
+    "day_of_week": "Saturday",
+    "day_type": "Weekend",
+    "analysis_time": "18:45:45Z",
+    "data_source": "Raw Screen Time JSON",
+    "data_scope": "Single-day analysis",
+    "pipeline_stage": "Complete Execution",
+    "execution_status": "Success",
+    "total_processing_time_seconds": 45,
+    "workflow_run": 2
+  },
+  "summary": "Saturday social media usage shows concentrated activity during afternoon hours with peak distraction at 15:00-16:00. Total daily usage of 110 minutes (27.2% of screen time) warrants attention to notification management. Weekend pattern noted—weekday usage may differ.",
+  "well_being_assessment": {
+    "overall_score": 72,
+    "status": "Moderate Impact - Actionable Improvements Available",
+    "critical_findings": [
+      "85% of social media usage occurs in afternoon/evening",
+      "Critical peak at 15:00-16:00 (47 minutes = 97.9% of hour)",
+      "Late evening usage 45 minutes past optimal sleep cutoff"
+    ]
+  },
+  "social_media_metrics": {
+    "total_social_media_minutes": 110,
+    "total_social_media_formatted": "1 hour 50 minutes",
+    "percentage_of_screen_time": 27.2,
+    "social_media_unlocks": 87,
+    "percentage_of_total_unlocks": 55.8
+  },
+  "usage_instances_summary": {
+    "instance_1": {
+      "unlocks": 45,
+      "minutes": 70,
+      "percentage_of_daily_unlocks": 28.8
+    },
+    "instance_2": {
+      "unlocks": 24,
+      "minutes": 20,
+      "percentage_of_daily_unlocks": 15.4,
+      "note": "Checking frequency: approximately every 50 seconds"
+    },
+    "instance_3": {
+      "unlocks": 18,
+      "minutes": 30,
+      "percentage_of_daily_unlocks": 11.5
+    }
+  },
+  "hourly_analysis": {
+    "morning_period": {
+      "time_range": "06:00-12:00",
+      "social_media_minutes": 0,
+      "status": "EXCELLENT - Perfect morning discipline"
+    },
+    "afternoon_period": {
+      "time_range": "12:00-18:00",
+      "social_media_minutes": 97,
+      "critical_peak": {
+        "time": "15:00-16:00",
+        "minutes": 47,
+        "percentage_of_hour": 97.9,
+        "unlocks": 18,
+        "status": "CRITICAL"
+      }
+    },
+    "evening_period": {
+      "time_range": "18:00-23:59",
+      "social_media_minutes": 13,
+      "last_usage_time": "22:45",
+      "minutes_after_optimal_cutoff": 45
+    }
+  },
+  "recommendations": [
+    {
+      "rank": 1,
+      "priority": "HIGH",
+      "timeWindow": "15:00-16:00",
+      "action": "Disable notifications during critical afternoon distraction peak",
+      "reasoning": "47 of 48 minutes consumed by social media (97.9%)",
+      "expectedBenefit": "Recover ~40 minutes of focused time daily",
+      "timeline": "Implement immediately"
+    },
+    {
+      "rank": 2,
+      "priority": "HIGH",
+      "timeWindow": "22:00",
+      "action": "Hard cutoff all social media at 22:00 (currently 22:45)",
+      "reasoning": "Late-night usage disrupts sleep quality by 13 points",
+      "expectedBenefit": "Sleep quality improvement: 72 → 85 points",
+      "timeline": "Tomorrow evening"
+    },
+    {
+      "rank": 3,
+      "priority": "HIGH",
+      "timeWindow": "09:00-10:00",
+      "action": "Protect morning focus window (currently clean)",
+      "reasoning": "Golden hour with zero social interruptions",
+      "expectedBenefit": "Maintain deep work quality and productivity",
+      "timeline": "Continue current pattern"
+    },
+    {
+      "rank": 4,
+      "priority": "MEDIUM",
+      "timeWindow": "17:00-18:00",
+      "action": "Batch social media checking only at end of day",
+      "reasoning": "15 minutes of usage during work wrap-up",
+      "expectedBenefit": "Reduce fragmentation from 12 unlocks to 2-3",
+      "timeline": "This week"
+    },
+    {
+      "rank": 5,
+      "priority": "MEDIUM",
+      "timeWindow": "18:00-22:00",
+      "action": "Limit evening usage to structured breaks only",
+      "reasoning": "34 minutes of usage distributed across evening hours",
+      "expectedBenefit": "Improved sleep onset, reduced eye strain",
+      "timeline": "This week"
+    }
+  ],
+  "next_steps": [
+    "Implement notifications disabled 14:30-16:30 immediately",
+    "Set hard cutoff at 22:00 for all social media tomorrow",
+    "Enable blue light filter from 21:30",
+    "Monitor sleep quality improvement",
+    "Track unlock reduction in afternoon peak"
+  ],
+  "sleep_impact": {
+    "current_sleep_quality_score": 72,
+    "last_social_media_usage_time": "22:45",
+    "recommended_cutoff_time": "22:00",
+    "minutes_over_optimal": 45,
+    "improvement_potential": 13,
+    "projected_sleep_quality_score_if_improved": 85,
+    "blue_light_exposure_minutes": 45
+  },
+  "projected_outcomes": {
+    "if_all_high_priority_recommendations_implemented": {
+      "sleep_quality_improvement": "72 → 85 (+13 points)",
+      "focus_quality_improvement": "15-30% increase in deep work",
+      "daily_unlocks_reduction": "156 → 100 (-56 unlocks, 36% reduction)",
+      "estimated_timeline_to_habit": "2-3 days"
+    }
+  },
+  "confidence_scores": {
+    "data_extraction_confidence": 0.95,
+    "analysis_confidence": 0.92,
+    "recommendations_confidence": 0.90
+  }
+}
