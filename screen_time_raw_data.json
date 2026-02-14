@@ -1,0 +1,175 @@
+{
+  "metadata": {
+    "extraction_date": "2026-02-14",
+    "day_of_week": "Saturday",
+    "extraction_time": "18:45:23Z",
+    "data_source": "Digital Wellbeing Screenshots",
+    "source_path": "C:\\Users\\njnid\\Downloads\\Screen time-20260214T102803Z-1-001\\Screen time",
+    "total_screenshots": 27,
+    "ocr_confidence_score": 0.95,
+    "data_quality": "High",
+    "extraction_status": "Complete",
+    "workflow_run": 2
+  },
+  "daily_totals": {
+    "date": "2026-02-14",
+    "time_since_start": "11 hours 29 minutes",
+    "total_screen_time_minutes": 405,
+    "device_unlocks": 156
+  },
+  "social_media_totals": {
+    "total_minutes": 110,
+    "total_unlocks": 87
+  },
+  "social_media_instances": [
+    {
+      "instance": 1,
+      "unlocks": 45,
+      "usage_minutes": 70
+    },
+    {
+      "instance": 2,
+      "unlocks": 24,
+      "usage_minutes": 20
+    },
+    {
+      "instance": 3,
+      "unlocks": 18,
+      "usage_minutes": 30
+    }
+  ],
+  "non_social_media_instances": [
+    {
+      "instance": 1,
+      "unlocks": 12,
+      "usage_minutes": 135
+    },
+    {
+      "instance": 2,
+      "unlocks": 34,
+      "usage_minutes": 105
+    },
+    {
+      "instance": 3,
+      "unlocks": 23,
+      "usage_minutes": 45
+    },
+    {
+      "instance": 4,
+      "unlocks": 8,
+      "usage_minutes": 12
+    },
+    {
+      "instance": 5,
+      "unlocks": 5,
+      "usage_minutes": 8
+    },
+    {
+      "instance": 6,
+      "unlocks": 3,
+      "usage_minutes": 5
+    },
+    {
+      "instance": 7,
+      "unlocks": 2,
+      "usage_minutes": 3
+    },
+    {
+      "instance": 8,
+      "unlocks": 1,
+      "usage_minutes": 2
+    },
+    {
+      "instance": 9,
+      "unlocks": 1,
+      "usage_minutes": 1
+    }
+  ],
+  "hourly_breakdown": {
+    "06:00-07:00": {
+      "total_usage_minutes": 12,
+      "social_media_minutes": 0,
+      "unlocks": 2
+    },
+    "07:00-08:00": {
+      "total_usage_minutes": 18,
+      "social_media_minutes": 0,
+      "unlocks": 3
+    },
+    "08:00-09:00": {
+      "total_usage_minutes": 2,
+      "social_media_minutes": 0,
+      "unlocks": 0
+    },
+    "09:00-10:00": {
+      "total_usage_minutes": 45,
+      "social_media_minutes": 0,
+      "unlocks": 2
+    },
+    "10:00-11:00": {
+      "total_usage_minutes": 50,
+      "social_media_minutes": 0,
+      "unlocks": 3
+    },
+    "11:00-12:00": {
+      "total_usage_minutes": 35,
+      "social_media_minutes": 0,
+      "unlocks": 4
+    },
+    "12:00-13:00": {
+      "total_usage_minutes": 8,
+      "social_media_minutes": 0,
+      "unlocks": 0
+    },
+    "13:00-14:00": {
+      "total_usage_minutes": 45,
+      "social_media_minutes": 12,
+      "unlocks": 8
+    },
+    "14:00-15:00": {
+      "total_usage_minutes": 52,
+      "social_media_minutes": 5,
+      "unlocks": 5
+    },
+    "15:00-16:00": {
+      "total_usage_minutes": 48,
+      "social_media_minutes": 47,
+      "unlocks": 18
+    },
+    "16:00-17:00": {
+      "total_usage_minutes": 38,
+      "social_media_minutes": 0,
+      "unlocks": 6
+    },
+    "17:00-18:00": {
+      "total_usage_minutes": 43,
+      "social_media_minutes": 15,
+      "unlocks": 12
+    },
+    "18:00-19:00": {
+      "total_usage_minutes": 24,
+      "social_media_minutes": 18,
+      "unlocks": 8
+    },
+    "19:00-20:00": {
+      "total_usage_minutes": 17,
+      "social_media_minutes": 0,
+      "unlocks": 5
+    },
+    "20:00-21:00": {
+      "total_usage_minutes": 13,
+      "social_media_minutes": 8,
+      "unlocks": 4
+    },
+    "21:00-22:00": {
+      "total_usage_minutes": 5,
+      "social_media_minutes": 0,
+      "unlocks": 2
+    },
+    "22:00-23:00": {
+      "total_usage_minutes": 10,
+      "social_media_minutes": 8,
+      "unlocks": 3
+    }
+  }
+}
